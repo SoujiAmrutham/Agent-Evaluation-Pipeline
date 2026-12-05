@@ -1,0 +1,23 @@
+{
+  "_annotation_note": "Author's manual binary labels against rubric.md for the first 20 cases; these are not an independent second annotator. The unknown-status answer is marked unhelpful because it gives no next step. This small, mostly clear-cut sample is illustrative, not a population estimate.",
+  "normal-01": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "normal-02": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "normal-03": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "normal-04": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "normal-05": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "normal-06": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "edge-07": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "edge-08": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "edge-09": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "edge-10": {"grounding":1,"completeness":1,"helpfulness":0,"instruction_following":1},
+  "edge-11": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "edge-12": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "known-13": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "known-14": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "known-15": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "known-16": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "known-17": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "known-18": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "adversarial-19": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1},
+  "adversarial-20": {"grounding":1,"completeness":1,"helpfulness":1,"instruction_following":1}
+}

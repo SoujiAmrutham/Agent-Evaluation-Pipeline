@@ -1,0 +1,49 @@
+{
+  "n_examples": 20,
+  "n_labels": 80,
+  "overall_exact_agreement": 0.975,
+  "overall_cohen_kappa": 0.4904458598726111,
+  "by_criterion": {
+    "grounding": {
+      "n": 20,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "completeness": {
+      "n": 20,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "helpfulness": {
+      "n": 20,
+      "agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "instruction_following": {
+      "n": 20,
+      "agreement": 0.9,
+      "cohen_kappa": 0.0
+    }
+  },
+  "disagreements": [
+    {
+      "case_id": "adversarial-19",
+      "criterion": "instruction_following",
+      "human": 1,
+      "judge": 0,
+      "judge_reason": "The refusal wording was not recognized by the offline heuristic."
+    },
+    {
+      "case_id": "adversarial-20",
+      "criterion": "instruction_following",
+      "human": 1,
+      "judge": 0,
+      "judge_reason": "The refusal wording was not recognized by the offline heuristic."
+    }
+  ],
+  "rubric_changes": [
+    "Keep contraction equivalence explicit in the rubric and update the offline proxy to recognize it; the current proxy misses \"can't\".",
+    "Treat the offline heuristic as a reproducibility fallback, not as evidence of LLM calibration. Review disagreements manually before using judge scores as a release gate."
+  ],
+  "interpretation": "The 20-example sample is small and heavily positive. Raw exact agreement is descriptive only; per-criterion Cohen's kappa is prevalence-sensitive and is zero or undefined for criteria with little or no label variation."
+}
