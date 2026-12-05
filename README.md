@@ -5,6 +5,14 @@ edge, known-failure, and adversarial inputs; inspects tool trajectories; applies
 hard, deterministic release checks; scores answer quality with a rubric judge;
 compares scores with human labels; runs regression cases; and writes reports.
 
+## Production strategy review
+
+The companion design review for a regulated enterprise assistant, covering the
+evaluation levels, dataset lifecycle, deterministic tool controls, judge
+calibration, CI/CD gates, monitoring, and risk mitigations, is in
+[docs/production-evaluation-strategy.md](docs/production-evaluation-strategy.md).
+It includes the architecture diagram requested in the brief.
+
 > **Scope:** The repository was empty when this project was started, so the
 > included `SupportAgent` is a runnable, deterministic demonstration agent with
 > in-memory order/refund tools. It does not access a real order system or issue
